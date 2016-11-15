@@ -1,5 +1,10 @@
 Welcome to the vibraCollar wiki!
 
+## Reference Spreadsheet
+
+* [spreadsheet](https://docs.google.com/spreadsheets/d/1UrFJ6ol7iAdWMtofXXedSeSbeaIzjXZirFW49yWJppI/edit#gid=0)
+
+
 ## Some ideas to start with:
 Here are some ideas to start thinking about how to create what we need:
 * [Adafruit Haptic Headband](https://learn.adafruit.com/haptic-headband?embeds=allow);
