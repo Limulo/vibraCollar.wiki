@@ -13,8 +13,19 @@ Here are some ideas to start thinking about how to create what we need:
 Here's a list of the components that we might need to build the system:
 
 ### The Collar:
-* a microcontroller (the smaller the better): Arduino Nano, [Adafruit Flora](https://www.adafruit.com/product/659), Teensy
-* a way to power it, some sort of battery or similar
+#### Microcontroller
+(the smaller the better)
+* [Arduino Micro](https://store.arduino.cc/product/GBX00053) (18,00 eur + VAT)
+* [Arduino Mini 05](https://store.arduino.cc/product/A000087) (14,00 eur + VAT)
+* [Arduino Lilypad](https://store.arduino.cc/product/A000011) (15,90 eur + VAT)
+* [Adafruit Flora](https://www.adafruit.com/product/659)
+* Teensy
+* Gemma
+
+
+and a way to power it, some sort of **battery** or similar.
+
+#### Vibration Motor
 * a [vibration motor](https://www.adafruit.com/products/1201).
 * (optional) a motor driver circuit thank to which we will be able to create different vibration patterns. Here's the Adafuit [DRV2605L](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout);
 
