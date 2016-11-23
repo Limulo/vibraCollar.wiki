@@ -31,7 +31,9 @@ and a way to power it, some sort of **battery** or similar.
 We can try to use these devices:
 * [RF Link receiver](https://www.sparkfun.com/products/10535)
 * [RF Link transmitter](https://www.sparkfun.com/products/10532)
+
 or 
+
 ## Similar components
 * Receivers - RX-B1 (433.92MHz) (also known as ST-RX04-ASK)
 * Transmitters - TX-C1 (433.92MHz)
