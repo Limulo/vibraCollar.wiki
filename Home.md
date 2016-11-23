@@ -34,20 +34,18 @@ We can try to use these devices:
 
 or 
 
-## Similar components
+#### Similar components
 * Receivers - RX-B1 (433.92MHz) (also known as ST-RX04-ASK)
 * Transmitters - TX-C1 (433.92MHz)
 * Transceivers - DR3100 (433.92MHz)
 
-## Tutorial
+##### Tutorial
 This is a [great tutotial](http://www.gammon.com.au/forum/?id=11506) on how to create a remote-controlled car.
 
-## Battery
+#### Battery
 * [Here](https://learn.adafruit.com/all-about-batteries?view=all)'s a tutorial on batteries by **lady ada**. [Here](https://learn.adafruit.com/li-ion-and-lipoly-batteries)'2 another one on **LiPo** battery.
 
 * **Notes**: If we find that we need a LiPo battery its necessary to also buy a LiPo battery charger like [this one](https://www.adafruit.com/products/1304). You can use it to charge your battery directly form you USB port!
-
-
 
 ### The remote controller
 TODO
