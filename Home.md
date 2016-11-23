@@ -22,12 +22,16 @@ Here's a list of the components that we might need to build the system:
 * Teensy
 * Gemma
 
-
 and a way to power it, some sort of **battery** or similar.
 
 #### Vibration Motor
 * a [vibration motor](https://www.adafruit.com/products/1201).
 * (optional) a motor driver circuit thank to which we will be able to create different vibration patterns. Here's the Adafuit [DRV2605L](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout);
+
+#### Radio Bridge
+We can try to use these devices:
+* [RF Link receiver](https://www.sparkfun.com/products/10535)
+* [RF Link transmitter](https://www.sparkfun.com/products/10532)
 
 ### The remote controller
 
