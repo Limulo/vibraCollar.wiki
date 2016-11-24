@@ -1,5 +1,10 @@
 We are using radio frequency to communicate between the remote control and the collar so we have to learn something about the theory and practice of radio communication!
 
+## Variuous stuff
+* [Federazione Italiana Aeromodellismo](http://www.fiamaero.it/radiocomando/radiocomando.htm)
+* [articolo interessante sui telecomandi per cancelli](https://caravelli.wordpress.com/category/compatibilita/)
+* [telecomandi universali](https://www.telecomandiuniversali.it/index.php?lang=it)
+
 ## What is a "SAW filter"?
 [SAW fitler]()
 
