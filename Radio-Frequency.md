@@ -9,5 +9,5 @@ We are using radio frequency to communicate between the remote control and the c
 ## What is the so called "supereterodina"?
 [super eterodina]()
 
-## Suppl
+## Suppliers
 * the italian [AUREL Spa](http://www.aurelwireless.com/), whose products are being sold also by **Futura Elettronica**; 
