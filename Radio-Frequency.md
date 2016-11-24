@@ -7,6 +7,8 @@ We are using radio frequency to communicate between the remote control and the c
 
 [Rolling Code](https://en.wikipedia.org/wiki/Rolling_code) is a particular encryption system used to protect communication between radio transmitter and receivers, typically used for garage doors and keyless cars.
 
+**Uso Libero** - 434.92MHz modulazione AM.
+
 ## What is a "SAW filter"?
 [SAW fitler]()
 
