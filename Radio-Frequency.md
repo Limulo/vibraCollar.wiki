@@ -9,16 +9,16 @@ In Italia, una delle frequenze più utilizzate per questo tipo di applicazioni, 
 
 Per quanto concerne la portata invece bisogna che il dispositivo trasmettitore sia in grado di erogare una potenza sufficiente. 
 
-Per raggiungere i **100 metri** di distanza ad esempio serve che il trasmettitore sia in grado di erogare almeno **50mW** di potenza (il modulo [TX433SAW](http://www.futurashop.it/modulo-tx-50-mw-8110-tx433saw) della _Aurel_ e disponibile presso _Futura Elettronica_ è in grado di fornire tale potenza se alimentato a 12V, [[datasheet](http://www.futurashop.it/Allegato_PDF_IT/8110-TX433SAW.pdf)]).
+Per raggiungere i **100 metri** di distanza ad esempio serve che il trasmettitore sia in grado di erogare almeno **50mW** di potenza (il modulo [TX433SAW](http://www.futurashop.it/modulo-tx-50-mw-8110-tx433saw) [[datasheet](http://www.futurashop.it/Allegato_PDF_IT/8110-TX433SAW.pdf)] della _Aurel_ e disponibile presso _Futura Elettronica_, è in grado di fornire tale potenza se alimentato a 12V (usando le [tipiche batterie](https://www.telecomandiuniversali.it/pila-duracell-alcalina-12-volt-23a-la-classica-batteria-per-telecomando.html) per telecomandi)).
 
 ### Codifiche
 A questo punto ci si potrebbe chiedere, non si potrebbe usare un telecomando per cancelli esistente come trasmettitore e una sola scheda Arduino come ricevente. Programmandola opportunamente per adattarsi al telecomando?
 
 Qui sorgono ulteriori questioni relative all'accoppiamento tra trasmettitore e ricevitore, alla codifica e decodifica del segnale.
 
-* algoritmo [Keeloq](http://www.futurashop.it/ricevitore-uscita-4-bit-con-hcs-8110-rx-4mhcs-4b?search=%208110-RX-4MHCS)
+* algoritmo [Keeloq](https://en.wikipedia.org/wiki/KeeLoq). Un'altra spiegazione [qui](http://www.futurashop.it/ricevitore-uscita-4-bit-con-hcs-8110-rx-4mhcs-4b?search=%208110-RX-4MHCS);
 * **codice fisso** tramite l'uso del _dip switch_ ![dip switch](https://caravelli.files.wordpress.com/2014/04/dip-switchs-10.jpg);
-* **codice dinamico** o **[rolling code](https://en.wikipedia.org/wiki/Rolling_code)** is a particular encryption system used to protect communication between radio transmitter and receivers, typically used for garage doors and keyless cars.
+* **codice dinamico** o **[rolling code](https://en.wikipedia.org/wiki/Rolling_code)** is a particular encryption system used to protect communication between radio transmitter and receivers, typically used for garage doors and keyless cars (nuova codifica **[Augmented Rolling Code](https://www.telecomandiuniversali.it/item/33-nuovi-telecomandi-con-codifica-arc-e-basi-dell-informatica-quotidiana-che-citiamo-tutti-i-giorni.html)** a 128bit).
 
 ## Various stuff
 * [Federazione Italiana Aeromodellismo](http://www.fiamaero.it/radiocomando/radiocomando.htm)
