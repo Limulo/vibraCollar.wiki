@@ -3,9 +3,15 @@ We are using radio frequency to communicate between the remote control and the c
 ## General informations
 La comunicazione radio più economica è quella a modulazione di ampiezza (AM), la stessa utilizzata per i controlli remoti dei cancelli automatici o delle automobili. 
 
+### Interferenze
 Il problema della comunicazione AM è che l'una esclude l'altra; se la si deve usare in ambiente urbano è bene evitare che la comunicazione sia continua. Piuttosto (proprio come fanno i telecomandi e gli altri dispositivi sopra citati) si deve preferire una comunicazione spot.
 
 In Italia, una delle frequenze più utilizzate per questo tipo di applicazioni, che ricadono nella categora **libero uso**, è la **433.92 MHz**.
+
+Per questo, i dispositivi indicati da _Tom Igoe_ (ripsttivamente [RF Link ricevitore](https://www.sparkfun.com/products/10535) e [RF Link trasmettitore](https://www.sparkfun.com/products/10532)) non possono essere usati o commercializzati in Italia.
+
+
+### Portata
 
 Per quanto concerne la portata invece bisogna che il dispositivo trasmettitore sia in grado di erogare una potenza sufficiente. 
 
