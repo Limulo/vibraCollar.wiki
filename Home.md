@@ -36,7 +36,8 @@ This is a [great tutotial](http://www.gammon.com.au/forum/?id=11506) on how to c
 * **Notes**: If we find that we need a LiPo battery its necessary to also buy a LiPo battery charger like [this one](https://www.adafruit.com/products/1304). You can use it to charge your battery directly form you USB port!
 
 ### The remote controller
-TODO
+
+Radio communication it's a difficult topic, but fortunately [here](https://learn.adafruit.com/audio-fx-remote-control/wiring?view=all)'s a tutorial that can be useful for use to read and take inspiration.
 
 ## Buiding Process
 
